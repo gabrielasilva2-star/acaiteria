@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+.admin-header {
+    background: #4b145f;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header h2 {
+    font-size: 1.4rem;
+}
+
+.admin-header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+.admin-container {
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* FORM */
+.admin-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 450px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.admin-form input,
+.admin-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.admin-form button {
+    background: #4b145f;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* LISTA */
+.produto {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.produto strong {
+    font-size: 1.1rem;
+}
+
+.produto a {
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.produto .editar {
+    color: #4b145f;
+}
+
+.produto .excluir {
+    color: red;
+}
+

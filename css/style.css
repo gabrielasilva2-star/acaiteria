@@ -1,0 +1,166 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a1a, #2b0a3d);
+    color: #fff;
+}
+
+/* CARDÁPIO */
+.cardapio-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background: #2b0a3d;
+    border-radius: 18px;
+    width: 240px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,.5);
+}
+
+/* IMAGEM */
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* TEXTO */
+.produto-nome {
+    margin: 10px 0 5px;
+    font-size: 1.1rem;
+}
+
+.produto-desc {
+    font-size: 0.9rem;
+    color: #ddd;
+}
+
+.produto-preco {
+    display: block;
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #ffccff;
+}
+
+/* BOTÃO */
+.btn-whats {
+    display: block;
+    background: #25d366;
+    color: #fff;
+    padding: 10px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* REDES SOCIAIS */
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.insta {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.whats {
+    background: #25d366;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+}
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.6);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffccff;
+}
+
+
+/* BANNER */
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 60px;
+    min-height: 60vh; /* controla tamanho */
+    background: linear-gradient(135deg, #2b0a3d, #1a1a1a);
+}
+
+.banner-texto {
+    max-width: 500px;
+}
+
+.banner-texto h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.banner-texto p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.banner img {
+    max-width: 380px;   /* LIMITA TAMANHO */
+    width: 100%;
+    border-radius: 20px;
+}
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .banner img {
+        margin-top: 20px;
+        max-width: 280px;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
